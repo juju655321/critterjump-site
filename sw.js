@@ -1,5 +1,5 @@
-/* v8 picks up Kevin, Sydney, and the new band tracks. */
-const CACHE = "critter-jump-v8";
+/* v9 picks up the band-matched pegs. */
+const CACHE = "critter-jump-v9";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
