@@ -8,10 +8,7 @@ The shipped `band-poster.svg` and `hills.svg` are placeholders drawn to match th
 | --- | --- | --- |
 | `public/assets/video/band_singer_loop.webm` | `/assets/video/band_singer_loop.webm` | 1280×720 VP9, Sydney Bee and the band, about 10.4 s. The menu offers this source first. Not precached; the browser streams it. |
 | `public/assets/video/band_singer_loop.mp4` | `/assets/video/band_singer_loop.mp4` | Same Sydney loop, H.264 faststart. Menu fallback when WebM is unavailable. Streamed, not precached. |
-| `public/assets/video/band_raft_loop.webm` | `/assets/video/band_raft_loop.webm` | 1280×400 (16:5) VP9, 9.1 s, 132 BPM, muted. First source on the in-game banner. Streamed, not precached. The film restarts with the banjo and is nudged back if it drifts by more than one beat. |
-| `public/assets/video/band_raft_loop.mp4` | `/assets/video/band_raft_loop.mp4` | Same 16:5 strip, H.264 faststart. Fallback after WebM. Streamed, not precached. |
-| `public/assets/video/band_raft_loop@2x.mp4` | `/assets/video/band_raft_loop@2x.mp4` | Sharper copy, used only on wide high-DPR screens. Not precached. |
-| `public/assets/images/band_raft_loop.png` | `/assets/images/band_raft_loop.png` | Poster under the raft banner. Precached. |
+| `src/ui/raft-band.ts` | in the game banner | Live raft band: Duke, Matt, Buddy, Sydney, and Kevin. Mouths and Buddy's drum follow the 138.1 BPM song clock. |
 | `public/assets/images/raft-empty.png` | `/assets/images/raft-empty.png` | Transparent yellow CLASS VI raft for the tray. Riders sit inside it. |
 | `public/assets/images/band-poster.svg` | `/assets/images/band-poster.svg` | Still frame, viewBox 960×540. Shown only if the PNG and the video both fail. |
 | `public/assets/images/band-poster.png` | `/assets/images/band-poster.png` | 1280×720 PNG poster. Used under the video and on its own if the loop cannot play. |

@@ -1,5 +1,5 @@
-/* v9 picks up the band-matched pegs. */
-const CACHE = "critter-jump-v9";
+/* v14 uses painted round pieces cut from the Critter Mountain lineup. */
+const CACHE = "critter-jump-v14";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
@@ -14,7 +14,14 @@ const PRECACHE = [
   "/apple-touch-icon.png",
   "/assets/images/band-poster.svg",
   "/assets/images/band-poster.png",
-  "/assets/images/band_raft_loop.png",
+  "/assets/images/critter-mountain-band.png",
+  "/assets/images/mascot/piece-matt.png",
+  "/assets/images/mascot/piece-buddy.png",
+  "/assets/images/mascot/piece-eagle.png",
+  "/assets/images/mascot/piece-sydney.png",
+  "/assets/images/mascot/piece-kevin.png",
+  "/assets/images/mascot/kevin-guitar.png",
+  "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
   "/assets/images/blue-ridge.svg",
   "/assets/audio/jump-little-garden-crew.mp3",
