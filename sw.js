@@ -1,5 +1,5 @@
-/* v14 uses painted round pieces cut from the Critter Mountain lineup. */
-const CACHE = "critter-jump-v14";
+/* v18 keeps the moonlit gorge seamless behind the board. */
+const CACHE = "critter-jump-v18";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
@@ -15,15 +15,11 @@ const PRECACHE = [
   "/assets/images/band-poster.svg",
   "/assets/images/band-poster.png",
   "/assets/images/critter-mountain-band.png",
-  "/assets/images/mascot/piece-matt.png",
-  "/assets/images/mascot/piece-buddy.png",
-  "/assets/images/mascot/piece-eagle.png",
-  "/assets/images/mascot/piece-sydney.png",
-  "/assets/images/mascot/piece-kevin.png",
+  "/assets/images/gorge-fire.jpg",
+  "/assets/images/gorge-night.jpg",
   "/assets/images/mascot/kevin-guitar.png",
   "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
-  "/assets/images/blue-ridge.svg",
   "/assets/audio/jump-little-garden-crew.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
   "/assets/audio/sfx/land_thunk.mp3",
