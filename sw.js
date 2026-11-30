@@ -1,5 +1,5 @@
-/* v19 sets the band painting directly on the gorge, without the card or the name pill. */
-const CACHE = "critter-jump-v19";
+/* v20 parks the header, hint, and actions in one dock so the gorge stays open. */
+const CACHE = "critter-jump-v20";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
