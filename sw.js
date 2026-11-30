@@ -1,5 +1,5 @@
-/* v20 parks the header, hint, and actions in one dock so the gorge stays open. */
-const CACHE = "critter-jump-v20";
+/* v21 strums only the picking hand. The fretting hand stays still. */
+const CACHE = "critter-jump-v21";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
