@@ -1,5 +1,5 @@
-/* v18 keeps the moonlit gorge seamless behind the board. */
-const CACHE = "critter-jump-v18";
+/* v19 sets the band painting directly on the gorge, without the card or the name pill. */
+const CACHE = "critter-jump-v19";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
