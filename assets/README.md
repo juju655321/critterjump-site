@@ -6,8 +6,8 @@ The shipped `band-poster.svg` and `hills.svg` are placeholders drawn to match th
 
 | File | Served at | Replace with |
 | --- | --- | --- |
-| `public/assets/video/band_singer_loop.webm` | `/assets/video/band_singer_loop.webm` | 1280×720 VP9, Sydney Bee and the band, about 10.4 s. The menu offers this source first. Not precached; the browser streams it. |
-| `public/assets/video/band_singer_loop.mp4` | `/assets/video/band_singer_loop.mp4` | Same Sydney loop, H.264 faststart. Menu fallback when WebM is unavailable. Streamed, not precached. |
+| `public/assets/video/band_singer_loop.webm` | `/assets/video/band_singer_loop.webm` | 1280×720 VP9, Sydney Bee with two backup singers and the band, about 8.9 s (Jump With Me v9). The menu offers this source first. Not precached; the browser streams it. |
+| `public/assets/video/band_singer_loop.mp4` | `/assets/video/band_singer_loop.mp4` | Same Jump With Me v9 loop, H.264 faststart. Menu fallback when WebM is unavailable. Streamed, not precached. |
 | `src/ui/raft-band.ts` | in the game banner | Live raft band: Duke, Matt, Buddy, Sydney, and Kevin. Mouths and Buddy's drum follow the 138.1 BPM song clock. |
 | `public/assets/images/raft-empty.png` | `/assets/images/raft-empty.png` | Transparent yellow CLASS VI raft for the tray. Riders sit inside it. |
 | `public/assets/images/band-poster.svg` | `/assets/images/band-poster.svg` | Still frame, viewBox 960×540. Shown only if the PNG and the video both fail. |

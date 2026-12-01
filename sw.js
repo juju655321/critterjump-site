@@ -1,5 +1,5 @@
-/* v23 precaches the built script and stylesheet, wraps the phone hint, and cycles Auto, day, and night. */
-const CACHE = "critter-jump-v23";
+/* v24 precaches the Jump With Me v9 band poster; videos stay streamed and are not precached. */
+const CACHE = "critter-jump-v24";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
