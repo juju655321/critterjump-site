@@ -1,10 +1,11 @@
-/* v21 strums only the picking hand. The fretting hand stays still. */
-const CACHE = "critter-jump-v21";
+/* v23 precaches the built script and stylesheet, wraps the phone hint, and cycles Auto, day, and night. */
+const CACHE = "critter-jump-v23";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
+const BUILD_ASSETS = ["/assets/index-Dd5DcF4c.js","/assets/index-BD49mFEh.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -64,6 +65,7 @@ const PRECACHE = [
   "/icons/icon-192.png",
   "/icons/icon-512.png",
   "/icons/icon-maskable-512.png",
+  ...BUILD_ASSETS,
 ];
 const PRECACHE_URLS = PRECACHE.map(scoped);
 
