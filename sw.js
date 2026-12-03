@@ -1,11 +1,11 @@
 /* v27 keeps the Jump With Me v9 loop, Sydney and both backup bees, on the full desktop frame. */
-const CACHE = "critter-jump-v29";
+const CACHE = "critter-jump-v30";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-B9CLowdp.js","/assets/index-B_k6oI3o.css"];
+const BUILD_ASSETS = ["/assets/index-f7987d54.js","/assets/index-40c6c3d6.css"];
 const PRECACHE = [
   "/",
   "/index.html",
