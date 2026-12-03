@@ -13,3 +13,14 @@ dialog.invite .lede,dialog.invite .kicker,dialog.invite h2{text-shadow:0 1px 0 #
 .panel.trail-panel .badge{background:#5c341466;color:#fff8e6;border-color:#8d5b2d;text-shadow:0 1px 2px #3b220ecc}
 .panel.trail-panel .board-pick{background:transparent;border-color:#8d5b2dcc;box-shadow:none}
 .panel.trail-panel .board-pick span,.panel.trail-panel .board-pick small,.panel.trail-panel .level-host p{color:#fff8e6;text-shadow:0 1px 2px #2a1608,0 0 8px #2a1608cc}
+
+/* Painted West Virginia backgrounds on the cream menu pages (cjdist29) */
+.panel.wv-bg{background-color:#7fae5a;background-image:linear-gradient(#fffbeb4d,#fffbeb66),var(--wv-day);background-size:cover;background-position:50% 50%;background-repeat:no-repeat}
+html[data-sky=night] .panel.wv-bg{background-color:#0c1633;background-image:linear-gradient(#fff8e666,#fff8e680),var(--wv-night)}
+.wv-menu{--wv-day:url("/assets/images/stages/stage07-river-valley-overlook-day.jpg");--wv-night:url("/assets/images/stages/stage07-river-valley-overlook-night.jpg")}
+.wv-howto{--wv-day:url("/assets/images/stages/stage06-gristmill-day.jpg");--wv-night:url("/assets/images/stages/stage06-gristmill-night.jpg")}
+.wv-settings{--wv-day:url("/assets/images/stages/stage11-highland-overlook-day.jpg");--wv-night:url("/assets/images/stages/stage11-highland-overlook-night.jpg")}
+.wv-scores{--wv-day:url("/assets/images/stages/stage10-wide-falls-day.jpg");--wv-night:url("/assets/images/stages/stage10-wide-falls-night.jpg")}
+.wv-privacy{--wv-day:url("/assets/images/stages/stage08-cliff-valley-day.jpg");--wv-night:url("/assets/images/stages/stage08-cliff-valley-night.jpg")}
+
+.panel.wv-bg .lede,.panel.wv-bg .kicker,.panel.wv-bg h1,.panel.wv-bg .prose,.panel.wv-bg .fine,.panel.wv-bg p{text-shadow:0 1px 0 #fffbebd9,0 0 8px #fffbebcc,0 0 16px #fffbebaa}
