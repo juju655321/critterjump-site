@@ -1,11 +1,11 @@
 /* v27 keeps the Jump With Me v9 loop, Sydney and both backup bees, on the full desktop frame. */
-const CACHE = "critter-jump-v30";
+const CACHE = "critter-jump-v31";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-f7987d54.js","/assets/index-40c6c3d6.css"];
+const BUILD_ASSETS = ["/assets/index-c4aede09.js","/assets/index-40c6c3d6.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -21,7 +21,7 @@ const PRECACHE = [
   "/assets/images/mascot/kevin-guitar.png",
   "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
-  "/assets/audio/jump-little-garden-crew.mp3",
+  "/assets/audio/sydney-bee-jump-with-me.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
   "/assets/audio/sfx/land_thunk.mp3",
   "/assets/audio/sfx/splash.mp3",
