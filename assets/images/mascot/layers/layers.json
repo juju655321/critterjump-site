@@ -3,8 +3,8 @@
     "width": 634,
     "height": 1024
   },
-  "bpm": 132,
-  "audio": "../../audio/jump-little-garden-crew.mp3",
+  "bpm": 108.1,
+  "audio": "../../audio/sydney-bee-jump-with-me.mp3",
   "stack_back_to_front": [
     "legs",
     "torso",

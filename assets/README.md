@@ -8,12 +8,12 @@ The shipped `band-poster.svg` and `hills.svg` are placeholders drawn to match th
 | --- | --- | --- |
 | `public/assets/video/band_singer_loop.webm` | `/assets/video/band_singer_loop.webm` | 1280×720 VP9, Sydney Bee with two backup singers and the band, about 8.9 s (Jump With Me v9). The menu offers this source first. Not precached; the browser streams it. |
 | `public/assets/video/band_singer_loop.mp4` | `/assets/video/band_singer_loop.mp4` | Same Jump With Me v9 loop, H.264 faststart. Menu fallback when WebM is unavailable. Streamed, not precached. |
-| `src/ui/raft-band.ts` | in the game banner | Live raft band: Duke, Matt, Buddy, Sydney, and Kevin. Mouths and Buddy's drum follow the 138.1 BPM song clock. |
+| `src/ui/raft-band.ts` | in the game banner | Live raft band: Duke, Matt, Buddy, Sydney, and Kevin. Mouths and Buddy's drum follow the song clock: 108.1 BPM, first beat at 0.29 s, measured from `sydney-bee-jump-with-me.mp3`. |
 | `public/assets/images/raft-empty.png` | `/assets/images/raft-empty.png` | Transparent yellow CLASS VI raft for the tray. Riders sit inside it. |
 | `public/assets/images/band-poster.svg` | `/assets/images/band-poster.svg` | Still frame, viewBox 960×540. Shown only if the PNG and the video both fail. |
 | `public/assets/images/band-poster.png` | `/assets/images/band-poster.png` | 1280×720 PNG poster. Used under the video and on its own if the loop cannot play. |
 | `public/assets/images/hills.svg` | `/assets/images/hills.svg` | Page background. ViewBox 1440×900. Safe to replace. |
-| `public/assets/audio/jump-little-garden-crew.mp3` | `/assets/audio/jump-little-garden-crew.mp3` | Background tune, 138.1 BPM. Starts after the first tap. Mute is remembered. |
+| `public/assets/audio/sydney-bee-jump-with-me.mp3` | `/assets/audio/sydney-bee-jump-with-me.mp3` | Background song "Sydney Bee, Jump With Me", about 108.1 BPM. Starts after the first tap, pauses while the tab is hidden, and resumes when it comes back. Mute is remembered. |
 | `public/assets/audio/sfx/wood_clack.mp3` | `/assets/audio/sfx/wood_clack.mp3` | Peg pickup clack. A short tone plays if the file is missing. |
 | `public/assets/audio/sfx/land_thunk.mp3` | `/assets/audio/sfx/land_thunk.mp3` | Landing. |
 | `public/assets/audio/sfx/splash.mp3` | `/assets/audio/sfx/splash.mp3` | River splash into the tray. |

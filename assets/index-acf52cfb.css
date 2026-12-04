@@ -24,3 +24,68 @@ html[data-sky=night] .panel.wv-bg{background-color:#0c1633;background-image:line
 .wv-privacy{--wv-day:url("/assets/images/stages/stage08-cliff-valley-day.jpg");--wv-night:url("/assets/images/stages/stage08-cliff-valley-night.jpg")}
 
 .panel.wv-bg .lede,.panel.wv-bg .kicker,.panel.wv-bg h1,.panel.wv-bg .prose,.panel.wv-bg .fine,.panel.wv-bg p{text-shadow:0 1px 0 #fffbebd9,0 0 8px #fffbebcc,0 0 16px #fffbebaa}
+.tot-lede{min-height:1.4em}
+.tot-steps{gap:12px;margin:6px 0 14px;display:grid}
+.tot-step{background:#fff8eabf;border:3px solid #8d6a45;border-radius:18px;padding:8px 10px 6px;transition:opacity .3s,transform .3s,box-shadow .3s,border-color .3s;box-shadow:0 3px 0 #8d6a45}
+html[data-sky=night] .tot-step{background:#fff3dccc}
+.tot-step.is-locked{opacity:.55;filter:saturate(.6)}
+.tot-step.is-locked .tot-board{pointer-events:none}
+.tot-step.is-active{border-color:#f59e0b;box-shadow:0 3px 0 #b45309,0 0 0 4px #fbbf2466,0 0 22px #fbbf24aa;animation:tot-glow 1.6s ease-in-out infinite}
+.tot-step.is-done{border-color:#16a34a;box-shadow:0 3px 0 #15803d}
+.tot-head{align-items:center;gap:10px;font-weight:800;display:flex}
+.tot-head .lesson-num{flex:none;font-size:1.1rem}
+.tot-step.is-active .lesson-num{color:#fff;background:#f59e0b;border-color:#b45309}
+.tot-step.is-done .lesson-num{color:#fff;background:#22c55e;border-color:#15803d}
+.tot-title{flex:1;font-size:1.05rem}
+.tot-holes{color:#6b4f32;font-size:.85rem}
+.tot-check{flex:none;width:28px;height:28px;display:none}
+.tot-check circle{fill:#22c55e;stroke:#15803d;stroke-width:2px}
+.tot-check path{fill:none;stroke:#fff;stroke-width:3px;stroke-linecap:round;stroke-linejoin:round}
+.tot-step.is-done .tot-check{animation:tot-pop-in .45s cubic-bezier(.3,1.6,.5,1);display:block}
+.tot-step.is-done .tot-holes{display:none}
+.tot-board{width:calc(var(--n)*96px + 48px);max-width:100%;height:auto;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:grab;outline:none;margin:0 auto;display:block;overflow:visible}
+.tot-board:focus-visible{outline:3px solid #f59e0b;outline-offset:2px;border-radius:12px}
+.tot-step.is-done .tot-board{cursor:default}
+.tot-plank{stroke:#6b3e18;stroke-width:3px;filter:drop-shadow(0 4px 0 #5c3414)}
+.tot-grain{fill:none;stroke:#7a4a22;stroke-opacity:.35;stroke-width:2px;stroke-linecap:round}
+.tot-rim{fill:#e9c08a;stroke:#6b3e18;stroke-width:3px}
+.tot-pit{fill:#5a3416;stroke:#3b220e;stroke-width:2px}
+.tot-target{fill:#fde68a55;stroke:#f59e0b;stroke-width:4px;opacity:0;transform-box:fill-box;transform-origin:50%}
+.tot-step.is-active .tot-target{opacity:1;animation:tot-ring 1.1s ease-in-out infinite}
+.tot-arrow{fill:none;stroke:#f97316;stroke-width:6px;stroke-linecap:round;stroke-dasharray:10 9;opacity:0}
+.tot-spark{fill:#fff7c2;stroke:#f59e0b;stroke-width:2px;opacity:0}
+.tot-step.is-active .tot-arrow{opacity:1;animation:tot-dash .8s linear infinite}
+.tot-step.is-active .tot-spark{opacity:1}
+.tot-step.is-done .tot-arrow,.tot-step.is-done .tot-spark,.tot-step.is-done .tot-target{opacity:0;animation:none}
+.tot-peg .peg-label{display:none}
+.tot-peg{filter:drop-shadow(0 3px 1px #3b220e66)}
+.tot-hero.is-lifted{filter:drop-shadow(0 12px 4px #3b220e55)}
+.tot-step.is-active .tot-hero:not(.is-lifted) .tot-squash{animation:tot-bob .9s ease-in-out infinite}
+.tot-squash{transform-box:fill-box;transform-origin:50% 100%}
+.tot-squash.is-landing{animation:tot-land .42s cubic-bezier(.3,1.5,.5,1)}
+.tot-friend{transition:opacity .28s,transform .28s}
+.tot-friend.is-popped{opacity:0}
+.tot-friend.is-popped .tot-squash{transform:scale(1.5);transition:transform .28s ease-out}
+.tot-burst circle{fill:#fbbf24;stroke:#fff;stroke-width:1.5px;opacity:0}
+.tot-burst.is-on circle{animation:tot-burst .55s ease-out forwards}
+.tot-burst.is-on circle:nth-child(2n){fill:#f87171}
+.tot-burst.is-on circle:nth-child(3n){fill:#60a5fa}
+.tot-done{text-align:center;background:#fff8eae6;border:3px solid #16a34a;border-radius:18px;margin:4px 0 14px;padding:10px 12px 14px;animation:tot-pop-in .5s cubic-bezier(.3,1.6,.5,1);box-shadow:0 3px 0 #15803d}
+.tot-done[hidden]{display:none}
+.tot-done img{object-fit:contain;width:110px;height:130px;animation:.455s ease-in-out infinite miner-bob}
+.tot-done h2{margin:2px 0 4px}
+.tot-done p{margin:0 0 10px}
+.tot-done .stack{gap:8px}
+@keyframes tot-glow{50%{box-shadow:0 3px 0 #b45309,0 0 0 6px #fbbf2488,0 0 30px #fbbf24cc}}
+@keyframes tot-ring{50%{transform:scale(1.14);stroke-width:6px}}
+@keyframes tot-dash{to{stroke-dashoffset:-19px}}
+@keyframes tot-bob{50%{transform:translateY(-6px) scale(1.04,.97)}}
+@keyframes tot-land{0%{transform:scale(1.28,.7)}55%{transform:scale(.9,1.12)}to{transform:scale(1)}}
+@keyframes tot-burst{0%{opacity:1;transform:rotate(var(--a)) translate(0)}to{opacity:0;transform:rotate(var(--a)) translate(46px) scale(.4)}}
+@keyframes tot-pop-in{0%{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.tot-step.is-active,.tot-step.is-active .tot-target,.tot-step.is-active .tot-arrow,.tot-step.is-active .tot-hero .tot-squash,.tot-squash.is-landing,.tot-done,.tot-done img{animation:none}}
+
+/* cj33: landscape phones put the band and dock on the left and give the board the full height on the right. */
+@media (orientation:landscape) and (height<=520px){.game-shell{grid-template-columns:minmax(300px,1fr) auto;grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"stage play""dock play";align-items:stretch;gap:6px;padding:6px;display:grid}.game-shell>.stage{grid-area:stage;justify-content:center;align-items:center;min-width:0;min-height:0;margin:0;display:flex}.game-shell>.stage .stage-frame{width:auto;max-width:100%;height:100%;max-height:100%}.game-shell>.playfield{grid-area:play;width:min(calc(100dvh - 12px - env(safe-area-inset-top) - env(safe-area-inset-bottom)),58vw,calc(100vw - 318px - env(safe-area-inset-left) - env(safe-area-inset-right)));height:100%;min-height:0}.game-shell>.dock{grid-area:dock;min-width:0}.game-shell .board-wrap{align-items:center}.dock-main{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"titles score left""hint hint hint""actions actions actions";gap:4px 6px;display:grid}.dock .titles{flex:none;grid-area:titles;max-width:none}.dock #score-line{grid-area:score}.dock #peg-line{grid-area:left}.dock .coach{white-space:normal;text-overflow:unset;grid-area:hint;max-width:none;line-height:1.25;overflow:visible}.dock-actions{grid-area:actions;justify-content:space-between}.dock .hud-pill{flex:1 1 0;min-width:0;padding:4px 2px}}
+/* cj33: very narrow phones, and small phones turned sideways, give Undo, Hint, Restart and Quit room to breathe. */
+@media (width<=360px),(orientation:landscape) and (height<=520px) and (width<=740px){.dock-actions{gap:6px}.dock .coach-host,.dock .mascot{display:none}.dock .sky-btn{min-width:38px;padding:4px 3px}.dock .music-btn{white-space:normal;max-width:52px;padding:4px 5px;line-height:1.05}.dock .hud-pill{padding:4px 1px;font-size:.64rem}}

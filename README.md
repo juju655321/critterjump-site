@@ -2,4 +2,4 @@
 
 Built files for https://critterjump.com (GitHub Pages).
 
-This repository holds the public web build only. The game source stays in a private repository. Built for bug fixes: Auto/Day/Night sky, wrapping hints, deeper Hint search, and offline updates (cjdist24).
+This repository holds the public web build only. The game source stays in a private repository. The background song is "Sydney Bee, Jump With Me" (`assets/audio/sydney-bee-jump-with-me.mp3`). The welcome band animates to it at 108.1 BPM.

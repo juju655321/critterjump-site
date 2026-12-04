@@ -1,11 +1,11 @@
-/* v27 keeps the Jump With Me v9 loop, Sydney and both backup bees, on the full desktop frame. */
-const CACHE = "critter-jump-v31";
+/* v32 preview: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
+const CACHE = "critter-jump-v32-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-c4aede09.js","/assets/index-40c6c3d6.css"];
+const BUILD_ASSETS = ["/assets/index-ffe6778e.js","/assets/index-acf52cfb.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -62,6 +62,25 @@ const PRECACHE = [
   "/assets/audio/voice/bear_hey_buddy_1.mp3",
   "/assets/audio/voice/bear_hey_buddy_2.mp3",
   "/assets/audio/voice/bear_win.mp3",
+  // Fonts, coach portraits and Level 1 art, so a first offline visit still looks right.
+  "/assets/fredoka-latin-500-normal-B0JifZgm.woff2",
+  "/assets/fredoka-latin-600-normal-C4zohCW5.woff2",
+  "/assets/fredoka-latin-700-normal-BOIZVyIN.woff2",
+  "/assets/images/mascot/miner-portrait.png",
+  "/assets/images/mascot/miner-wave.png",
+  "/assets/images/mascot/miner-point.png",
+  "/assets/images/mascot/miner-cheer.png",
+  "/assets/images/mascot/miner-oops.png",
+  "/assets/images/mascot/miner-token.png",
+  "/assets/images/mascot/sydney-portrait.png",
+  "/assets/images/mascot/sydney-token-512.png",
+  "/assets/levels/L1-cardi/bg.png",
+  "/assets/levels/L1-cardi/boards/L1-1-circle.png",
+  "/assets/levels/L1-cardi/boards/L1-2-square.png",
+  "/assets/levels/L1-cardi/boards/L1-3-triangle.png",
+  "/assets/levels/L1-cardi/boards/L1-4-heart.png",
+  "/assets/levels/L1-cardi/host.png",
+  "/assets/levels/L1-cardi/title.png",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
   "/icons/icon-maskable-512.png",
@@ -91,7 +110,15 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
   // The band loops are multi-megabyte and played with Range requests.
   // Leave them to the browser so a cached 206 cannot break streaming.
-  if (url.pathname.includes("/assets/video/") || url.pathname.includes("@2x") || request.headers.has("range")) return;
+  if (url.pathname.includes("/assets/video/") || url.pathname.includes("@2x")) return;
+  if (request.headers.has("range")) {
+    // Sound effects and voice lines play through <audio>, which asks for byte ranges.
+    // Online they go straight to the network as before. Offline, slice the full
+    // precached copy so they still play. Nothing partial is ever written to the cache.
+    if (!url.pathname.includes("/assets/audio/")) return;
+    event.respondWith(fetch(request).catch(() => rangeFromCache(request)));
+    return;
+  }
   event.respondWith(
     fetch(request)
       .then((response) => {
@@ -104,3 +131,31 @@ self.addEventListener("fetch", (event) => {
       .catch(() => caches.match(request).then((hit) => hit || caches.match(scoped("/index.html")))),
   );
 });
+
+async function rangeFromCache(request) {
+  const hit = await caches.match(request.url);
+  if (!hit) return Response.error();
+  const body = await hit.arrayBuffer();
+  const size = body.byteLength;
+  const m = /bytes=(\d*)-(\d*)/.exec(request.headers.get("range") || "");
+  let start = m && m[1] !== "" ? Number(m[1]) : 0;
+  let end = m && m[2] !== "" ? Math.min(Number(m[2]), size - 1) : size - 1;
+  if (m && m[1] === "" && m[2] !== "") {
+    start = Math.max(0, size - Number(m[2]));
+    end = size - 1;
+  }
+  if (start >= size || start > end) {
+    return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${size}` } });
+  }
+  const slice = body.slice(start, end + 1);
+  return new Response(slice, {
+    status: 206,
+    statusText: "Partial Content",
+    headers: {
+      "Content-Type": hit.headers.get("Content-Type") || "audio/mpeg",
+      "Content-Range": `bytes ${start}-${end}/${size}`,
+      "Content-Length": String(slice.byteLength),
+      "Accept-Ranges": "bytes",
+    },
+  });
+}
