@@ -5,7 +5,7 @@ function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-e9b6497d.js","/assets/index-7b621116.css"];
+const BUILD_ASSETS = ["/assets/index-eef68565.js","/assets/index-a979d191.css"];
 const PRECACHE = [
   "/",
   "/index.html",
