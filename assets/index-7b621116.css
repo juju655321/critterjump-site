@@ -110,3 +110,13 @@ html[data-sky=night] .tot-step{background:#fff3dccc}
 
 /* cj35 board: board 10% smaller so the backdrop bridge shows more. Band stays above, dock below. */
 .board-wrap .board-frame{width:calc(min(100cqw,100cqh,96vw) * .9);height:calc(min(100cqw,100cqh,96vw) * .9)}
+
+
+/* cj36: band panel ~2x the area (same 1240:684 card), board sized from the space actually left (height and width), whole board and every piece on screen */
+.stage .stage-frame{height:clamp(84px,21dvh,210px);max-width:100%}
+.board-wrap{padding-bottom:2px}
+.board-wrap .board-frame{width:calc(min(100cqw,100cqh,96vw) * .9);height:calc(min(100cqw,100cqh,96vw) * .9);max-width:none}
+.game-shell{padding-bottom:max(6px,env(safe-area-inset-bottom))}
+.hbase{pointer-events:none}
+/* idle band video (held back by the browser or still loading): tell the player instead of looking like old art */
+.stage .stage-frame.band-idle::after{content:"Sydney Bee: tap to play";position:absolute;left:50%;bottom:8px;transform:translateX(-50%);background:#fff8e6e6;color:#5a2d0c;border:2px solid #5a2d0c;border-radius:999px;padding:2px 10px;font:800 .7rem/1.2 system-ui,sans-serif;white-space:nowrap;pointer-events:none}
