@@ -1,11 +1,11 @@
 /* v32: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
-const CACHE = "critter-jump-v32";
+const CACHE = "critter-jump-v33-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-b3c5dcad.js","/assets/index-14a8bd85.css"];
+const BUILD_ASSETS = ["/assets/index-3577fe0b.js","/assets/index-a99efe5d.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -21,6 +21,7 @@ const PRECACHE = [
   "/assets/images/mascot/kevin-guitar.png",
   "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
+  "/assets/images/sydney-bee-v10-poster.webp",
   "/assets/audio/sydney-bee-jump-with-me.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
   "/assets/audio/sfx/land_thunk.mp3",

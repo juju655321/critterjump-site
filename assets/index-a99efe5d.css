@@ -103,3 +103,10 @@ html[data-sky=night] .tot-step{background:#fff3dccc}
 .drag-portal .peg-label{display:none}
 .drag-wiggle{width:100%;height:100%}
 .drag-wiggle>svg{display:block;width:100%;height:100%}
+
+
+/* cj35: game band panel = Sydney Bee, Jump With Me v10 music video (rounded card, same panel size) */
+.stage .stage-frame video.band-song{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:14px;background:#126782;box-shadow:0 5px 8px #2b1a1266;pointer-events:none}
+
+/* cj35 board: board 10% smaller so the backdrop bridge shows more. Band stays above, dock below. */
+.board-wrap .board-frame{width:calc(min(100cqw,100cqh,96vw) * .9);height:calc(min(100cqw,100cqh,96vw) * .9)}
