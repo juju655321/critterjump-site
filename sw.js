@@ -5,7 +5,7 @@ function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-e8c9bf83.js","/assets/index-6edd321a.css"];
+const BUILD_ASSETS = ["/assets/index-e75fccb5.js","/assets/index-6edd321a.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -30,9 +30,14 @@ const PRECACHE = [
   "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
   "/assets/images/sydney-bee-v13-poster.webp",
-  "/assets/audio/critters/eagle_pickup_1.mp3",
-  "/assets/audio/critters/eagle_pickup_2.mp3",
-  "/assets/audio/critters/kevin_fart.mp3",
+  "/assets/audio/critters/eagle_screech_1.mp3",
+  "/assets/audio/critters/eagle_screech_2.mp3",
+  "/assets/audio/critters/eagle_screech_3.mp3",
+  "/assets/audio/critters/eagle_screech_4.mp3",
+  "/assets/audio/critters/kevin_fart_1.mp3",
+  "/assets/audio/critters/kevin_fart_2.mp3",
+  "/assets/audio/critters/kevin_fart_3.mp3",
+  "/assets/audio/critters/kevin_fart_4.mp3",
   "/assets/audio/sydney-bee-jump-with-me.mp3",
   "/assets/audio/bouncing-banjo.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
@@ -42,8 +47,14 @@ const PRECACHE = [
   "/assets/audio/sfx/oops.mp3",
   "/assets/audio/sfx/hint_sparkle.mp3",
   "/assets/audio/sfx/color_match_bonus.mp3",
-  "/assets/audio/sfx/victory_sting.mp3",
-  "/assets/audio/sfx/lose.mp3",
+  "/assets/audio/sfx/win_1.mp3",
+  "/assets/audio/sfx/win_2.mp3",
+  "/assets/audio/sfx/win_3.mp3",
+  "/assets/audio/sfx/win_4.mp3",
+  "/assets/audio/sfx/gameover_1.mp3",
+  "/assets/audio/sfx/gameover_2.mp3",
+  "/assets/audio/sfx/gameover_3.mp3",
+  "/assets/audio/sfx/gameover_4.mp3",
   "/assets/audio/critters/cardinal_pickup_1.mp3",
   "/assets/audio/critters/cardinal_pickup_2.mp3",
   "/assets/audio/critters/cardinal_jump_1.mp3",
