@@ -1,11 +1,11 @@
 /* v32: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
-const CACHE = "critter-jump-v37";
+const CACHE = "critter-jump-v38-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-3b01d04d.js","/assets/index-ebdbaee7.css"];
+const BUILD_ASSETS = ["/assets/index-de4b76a4.js","/assets/index-6edd321a.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -14,15 +14,18 @@ const PRECACHE = [
   "/favicon-32.png",
   "/apple-touch-icon.png",
   "/assets/images/band-poster.svg",
-  "/assets/images/band-poster.png",
+  "/assets/images/band-loop-v13-poster.png",
   "/assets/images/critter-mountain-band.png",
   "/assets/images/gorge-fire.jpg",
   "/assets/images/gorge-night.jpg",
   "/assets/images/mascot/kevin-guitar.png",
   "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
-  "/assets/images/sydney-bee-v10-poster.webp",
+  "/assets/images/sydney-bee-v13-poster.webp",
+  "/assets/audio/critters/eagle_pickup_1.mp3",
+  "/assets/audio/critters/eagle_pickup_2.mp3",
   "/assets/audio/sydney-bee-jump-with-me.mp3",
+  "/assets/audio/bouncing-banjo.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
   "/assets/audio/sfx/land_thunk.mp3",
   "/assets/audio/sfx/splash.mp3",
