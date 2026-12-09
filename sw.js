@@ -1,5 +1,5 @@
 /* v32: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
-const CACHE = "critter-jump-v41";
+const CACHE = "critter-jump-v42-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
@@ -81,6 +81,16 @@ const PRECACHE = [
   "/assets/audio/voice/bear_hey_buddy_1.mp3",
   "/assets/audio/voice/bear_hey_buddy_2.mp3",
   "/assets/audio/voice/bear_win.mp3",
+  "/assets/audio/voice/narrator_line_01_what_a_hop_kevin.mp3",
+  "/assets/audio/voice/narrator_line_02_fine_jump_down_the_holler.mp3",
+  "/assets/audio/voice/narrator_line_03_hop_after_hop_sydney_bee.mp3",
+  "/assets/audio/voice/narrator_line_04_buddys_on_a_roll.mp3",
+  "/assets/audio/voice/narrator_line_05_almost_done_just_a_couple_left.mp3",
+  "/assets/audio/voice/narrator_line_06_dukes_circlin_the_last_nests.mp3",
+  "/assets/audio/voice/narrator_line_07_new_trail_ahead_lets_hop.mp3",
+  "/assets/audio/voice/narrator_line_08_fresh_mountain_air_fresh_board.mp3",
+  "/assets/audio/voice/narrator_line_09_the_hollers_waitin_on_you.mp3",
+  "/assets/audio/voice/narrator_line_10_mothman_says_give_it_a_hop.mp3",
   // Fonts, coach portraits and Level 1 art, so a first offline visit still looks right.
   "/assets/fredoka-latin-500-normal-B0JifZgm.woff2",
   "/assets/fredoka-latin-600-normal-C4zohCW5.woff2",
