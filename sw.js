@@ -1,11 +1,11 @@
 /* v32: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
-const CACHE = "critter-jump-v38";
+const CACHE = "critter-jump-v39-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-de4b76a4.js","/assets/index-6edd321a.css"];
+const BUILD_ASSETS = ["/assets/index-3924fa61.js","/assets/index-6edd321a.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -18,12 +18,21 @@ const PRECACHE = [
   "/assets/images/critter-mountain-band.png",
   "/assets/images/gorge-fire.jpg",
   "/assets/images/gorge-night.jpg",
+  "/assets/images/stages/stage12-beauty-mountain-overlook-day.jpg",
+  "/assets/images/stages/stage12-beauty-mountain-overlook-night.jpg",
+  "/assets/images/stages/stage13-blackwater-falls-day.jpg",
+  "/assets/images/stages/stage13-blackwater-falls-night.jpg",
+  "/assets/images/stages/stage14-dolly-sods-day.jpg",
+  "/assets/images/stages/stage14-dolly-sods-night.jpg",
+  "/assets/images/stages/stage15-seneca-rocks-day.jpg",
+  "/assets/images/stages/stage15-seneca-rocks-night.jpg",
   "/assets/images/mascot/kevin-guitar.png",
   "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
   "/assets/images/sydney-bee-v13-poster.webp",
   "/assets/audio/critters/eagle_pickup_1.mp3",
   "/assets/audio/critters/eagle_pickup_2.mp3",
+  "/assets/audio/critters/kevin_fart.mp3",
   "/assets/audio/sydney-bee-jump-with-me.mp3",
   "/assets/audio/bouncing-banjo.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
