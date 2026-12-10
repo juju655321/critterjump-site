@@ -1,5 +1,5 @@
 /* v32: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
-const CACHE = "critter-jump-v44";
+const CACHE = "critter-jump-v45-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
@@ -35,6 +35,8 @@ const PRECACHE = [
   "/assets/audio/critters/kevin_fart_4.mp3",
   "/assets/audio/sydney-bee-jump-with-me.mp3",
   "/assets/audio/bouncing-banjo.mp3",
+  "/assets/audio/jumping-jack-flashlight.mp3",
+  "/assets/audio/jumping-jack-flashlight-extended.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
   "/assets/audio/sfx/land_thunk.mp3",
   "/assets/audio/sfx/splash.mp3",
@@ -71,6 +73,21 @@ const PRECACHE = [
   "/assets/audio/critters/mothman_jump_1.mp3",
   "/assets/audio/critters/mothman_jump_2.mp3",
   "/assets/audio/voice/welcome.mp3",
+  "/assets/audio/voice/win_kevin_1.mp3",
+  "/assets/audio/voice/win_kevin_2.mp3",
+  "/assets/audio/voice/win_kevin_3.mp3",
+  "/assets/audio/voice/win_sydney_1.mp3",
+  "/assets/audio/voice/win_sydney_2.mp3",
+  "/assets/audio/voice/win_sydney_3.mp3",
+  "/assets/audio/voice/win_eagle_1.mp3",
+  "/assets/audio/voice/win_eagle_2.mp3",
+  "/assets/audio/voice/win_eagle_3.mp3",
+  "/assets/audio/voice/win_buddy_1.mp3",
+  "/assets/audio/voice/win_buddy_2.mp3",
+  "/assets/audio/voice/win_buddy_3.mp3",
+  "/assets/audio/voice/win_mothman_1.mp3",
+  "/assets/audio/voice/win_mothman_2.mp3",
+  "/assets/audio/voice/win_mothman_3.mp3",
   "/assets/audio/voice/splash.mp3",
   "/assets/audio/voice/mothman.mp3",
   "/assets/audio/voice/victory.mp3",

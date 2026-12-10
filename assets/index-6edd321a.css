@@ -245,3 +245,45 @@ dialog.tot-done p{margin:0 0 10px}
 @keyframes tot-done-backdrop-in{0%{opacity:0}to{opacity:1}}
 @media (max-height:520px){dialog.tot-done{padding:6px 12px 10px}dialog.tot-done img{width:78px;height:92px}dialog.tot-done .btn{min-height:44px}}
 @media (prefers-reduced-motion:reduce){dialog.tot-done[open],dialog.tot-done::backdrop{animation:none}}
+/* cj45: consolidated level tiles on the home screen */
+.wv-menu .hero-frame{aspect-ratio:auto;height:104px;overflow:hidden;border-radius:16px}
+.wv-menu .hero-frame img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.wv-menu .welcome-row{margin-top:4px}
+.wv-menu .welcome-row .miner-pose{width:54px;height:70px}
+.wv-menu .welcome-row h1{font-size:1.55rem;line-height:1.02;margin:0}
+.wv-menu .lede{display:none}
+.wv-menu .stack{margin-top:6px;gap:6px}
+.wv-menu .stack .btn.primary{min-height:46px;padding:6px 14px}
+.cj-home-levels{margin-top:8px;padding:8px 8px 9px;border-radius:18px;border:2px solid #78350f;background:linear-gradient(#fff7dfcc,#fde9b8b8);box-shadow:0 3px 0 #78350f,inset 0 1px 0 #fff}
+.cj-home-levels-head{display:flex;justify-content:space-between;align-items:baseline;padding:0 4px 5px}
+.cj-home-levels-title{font-weight:800;font-size:.98rem;color:#7c2d12}
+.cj-home-levels-sub{font-size:.7rem;font-weight:700;color:#92400e}
+.cj-lvl-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.cj-lvl{appearance:none;position:relative;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:2px;min-height:80px;padding:5px 2px 5px;border-radius:14px;border:2px solid var(--td);background:linear-gradient(180deg,#fffdf5 0%,#fff3cf 60%,#fde3a1 100%);color:#3b2412;font:inherit;box-shadow:0 3px 0 var(--td),inset 0 2px 0 #fff;transition:transform .12s cubic-bezier(.3,1.6,.5,1),box-shadow .12s ease;-webkit-tap-highlight-color:transparent;touch-action:manipulation;overflow:hidden}
+.cj-lvl:before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:linear-gradient(90deg,var(--tc),var(--td))}
+.cj-lvl:active{transform:translateY(2px) scale(.94);box-shadow:0 1px 0 var(--td)}
+.cj-lvl:focus-visible{outline:3px solid var(--teal,#0d9488);outline-offset:2px}
+.cj-lvl-num{margin-top:6px;display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 5px;border-radius:999px;background:radial-gradient(circle at 35% 30%,#fff 0%,var(--tc) 45%,var(--td) 100%);color:#fff;font-weight:800;font-size:.86rem;text-shadow:0 1px 1px #0006;border:1.5px solid #fff;box-shadow:0 1px 2px #0004}
+.cj-lvl-name{font-weight:800;font-size:.62rem;line-height:1.08;text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:1.34em}
+.cj-lvl-prog{display:flex;align-items:center;gap:3px;margin-top:auto}
+.cj-lvl-dots{display:inline-flex;gap:2px}
+.cj-lvl-dot{width:6px;height:6px;border-radius:50%;border:1px solid #78350f;background:#fff}
+.cj-lvl-dot.done{background:#22c55e;border-color:#166534}
+.cj-lvl-dot.open{background:#fde68a}
+.cj-lvl-dot.lock{background:#d6d3d1;border-color:#a8a29e}
+.cj-lvl-stars{font-size:.6rem;font-weight:800;color:#b45309;line-height:1}
+.cj-lvl-stars span{color:#f59e0b;text-shadow:0 0 2px #92400e}
+.cj-lvl.is-next{animation:cj-lvl-bob 1.8s ease-in-out infinite;box-shadow:0 3px 0 var(--td),0 0 0 3px #fbbf24aa,0 0 14px #fbbf2488}
+.cj-lvl.is-locked{filter:saturate(.35);background:linear-gradient(180deg,#f5f5f4,#e7e5e4);cursor:not-allowed}
+.cj-lvl.is-locked .cj-lvl-num{opacity:.7}
+.cj-lvl-lock{position:absolute;top:9px;right:3px;width:15px;height:15px}
+.cj-lvl-lock svg{width:100%;height:100%;display:block}
+.cj-lvl.is-done:after{content:"✓";position:absolute;top:8px;right:4px;font-size:.7rem;font-weight:900;color:#166534}
+.cj-lvl.cj-shake{animation:cj-lvl-shake .38s ease}
+.cj-home-mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px}
+.cj-home-mini .btn{min-height:38px;padding:4px 2px;font-size:.74rem;white-space:normal;line-height:1.05}
+.wv-menu .fine{margin-top:6px;font-size:.72rem}
+@keyframes cj-lvl-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes cj-lvl-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px) rotate(-2deg)}75%{transform:translateX(4px) rotate(2deg)}}
+@media (prefers-reduced-motion:reduce){.cj-lvl.is-next,.cj-lvl.cj-shake{animation:none}}
+@media (max-height:720px){.wv-menu .hero-frame{height:80px}.wv-menu .welcome-row .miner-pose{width:44px;height:56px}.cj-lvl{min-height:70px}}
