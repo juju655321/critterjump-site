@@ -287,3 +287,10 @@ dialog.tot-done p{margin:0 0 10px}
 @keyframes cj-lvl-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px) rotate(-2deg)}75%{transform:translateX(4px) rotate(2deg)}}
 @media (prefers-reduced-motion:reduce){.cj-lvl.is-next,.cj-lvl.cj-shake{animation:none}}
 @media (max-height:720px){.wv-menu .hero-frame{height:80px}.wv-menu .welcome-row .miner-pose{width:44px;height:56px}.cj-lvl{min-height:70px}}
+/* cj46: speaker icon beside the volume slider is a mute toggle */
+.cj-vol-mute{flex:none;display:grid;place-items:center;width:40px;height:40px;margin:-4px -4px -4px -6px;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .12s ease}
+.cj-vol-mute:active{transform:scale(.88)}
+.cj-vol-mute:focus-visible{outline:3px solid #f6c453;outline-offset:1px}
+.cj-vol .cj-vol-x{display:none}
+.cj-vol.is-muted .cj-vol-x{display:inline}
+.cj-vol.is-muted .cj-vol-waves{display:none}
