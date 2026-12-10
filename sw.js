@@ -1,5 +1,5 @@
 /* v32: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
-const CACHE = "critter-jump-v48";
+const CACHE = "critter-jump-v49-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
