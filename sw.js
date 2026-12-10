@@ -29,7 +29,6 @@ const PRECACHE = [
   "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
   "/assets/images/sydney-bee-v13-poster.webp",
-  "/assets/audio/critters/kevin_fart_1.mp3",
   "/assets/audio/critters/kevin_fart_3.mp3",
   "/assets/audio/critters/kevin_fart_4.mp3",
   "/assets/audio/critters/kevin_fart_new_1.mp3",
