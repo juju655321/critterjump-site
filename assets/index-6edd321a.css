@@ -294,3 +294,17 @@ dialog.tot-done p{margin:0 0 10px}
 .cj-vol .cj-vol-x{display:none}
 .cj-vol.is-muted .cj-vol-x{display:inline}
 .cj-vol.is-muted .cj-vol-waves{display:none}
+/* cj47: floating points pop-up on a successful hop */
+.cj-pts-pop{position:absolute;z-index:30;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:2px;transform:translate(-50%,-50%);will-change:transform,opacity;font-family:Fredoka,var(--font),system-ui,sans-serif;white-space:nowrap}
+.cj-pts-num{font-weight:700;font-size:clamp(30px,9vw,44px);line-height:1;color:var(--c,#ffd23a);-webkit-text-stroke:3px #3b1d0c;paint-order:stroke fill;text-shadow:0 3px 0 #3b1d0c,0 5px 10px #00000066,0 0 14px #fff6c088}
+.cj-pts-tag{font-weight:700;font-size:clamp(13px,3.6vw,17px);line-height:1.1;padding:2px 9px 3px;border-radius:999px;color:#fff8e1;background:linear-gradient(#ff8a3d,#e2541b);border:2px solid #5a2208;box-shadow:0 2px 0 #5a2208;text-shadow:0 1px 0 #5a2208}
+.cj-pts-pop.is-match .cj-pts-tag{background:linear-gradient(#7ee08a,#2fae55);border-color:#14532d;box-shadow:0 2px 0 #14532d}
+.cj-pts-spark{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#fff7c2;box-shadow:26px -10px 0 -1px #ffe27a,-28px -6px 0 -1px #fff,-18px 16px 0 -2px #ffe27a,22px 14px 0 -2px #fff,0 -26px 0 -1px #ffe27a;opacity:.9;animation:cj-pts-spark .9s ease-out forwards}
+@keyframes cj-pts-spark{0%{transform:scale(.2);opacity:0}20%{transform:scale(1.1);opacity:1}100%{transform:scale(1.8);opacity:0}}
+[data-sky=night] .cj-pts-num{color:var(--c,#ffd23a);-webkit-text-stroke-color:#120a24;text-shadow:0 3px 0 #120a24,0 0 16px #ffe27acc,0 0 28px #ffb34788}
+[data-sky=night] .cj-pts-tag{color:#fffbe8;border-color:#1b1033;box-shadow:0 2px 0 #1b1033}
+#score-line.cj-score-pulse strong{display:inline-block;animation:cj-score-pulse .6s cubic-bezier(.2,.8,.3,1)}
+#score-line.cj-score-pulse{animation:cj-score-glow .6s ease-out}
+@keyframes cj-score-pulse{0%{transform:scale(1)}30%{transform:scale(1.45) rotate(-4deg);color:#ffb703}60%{transform:scale(.92)}100%{transform:scale(1)}}
+@keyframes cj-score-glow{0%{box-shadow:0 0 0 0 #ffd23a00}30%{box-shadow:0 0 0 6px #ffd23a88}100%{box-shadow:0 0 0 12px #ffd23a00}}
+@media (prefers-reduced-motion: reduce){.cj-pts-spark{animation:none;opacity:0}#score-line.cj-score-pulse strong,#score-line.cj-score-pulse{animation:none}}
