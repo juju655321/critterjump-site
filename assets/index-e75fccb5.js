@@ -359,10 +359,11 @@ function cjSongPicker(e){let st=e.settings,ch=cjSongOk(st.song),nx=cjIsSong(st.s
     <p class="kicker">Privacy</p>
     <h1>Just this device</h1>
     <div class="prose">
-      <p>Almost Heaven Critter Jump is for kids and families. The toddler and baby How to Play lessons are made for little ones playing with a grown-up.</p>
+      <p>Almost Heaven Critter Jump is a family-friendly puzzle. The early How to Play lessons are short and gentle, so younger players can follow along with a grown-up.</p>
       <p>We don't collect personal information. There are no accounts, no ads, and no analytics. Your progress, scores, and settings stay on this device and are not sent to us.</p>
-      <p>The Critter Mountain video, the song “Sydney Bee, Jump With Me,” and the spoken lines play from files stored with the game. The game does not download anything while you play.</p>
+      <p>The music and the spoken lines play from files stored with the game. The game does not download anything while you play.</p>
       <p>Made by ${Z(o.author)}.</p>
+      <p>Questions? Email <a href="mailto:juju655321@gmail.com">juju655321@gmail.com</a>.</p>
     </div>
     <div class="stack">
       <button type="button" class="btn primary" data-action="menu">Back</button>

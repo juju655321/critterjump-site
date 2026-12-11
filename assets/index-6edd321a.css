@@ -410,3 +410,5 @@ html[data-sky=night] .cjw-badge{color:#f4d98a}
 .cjw-rank{max-width:100%;text-align:center}
 .cjw-scene-wrap{display:flex;justify-content:center}
 .game-shell.is-celebrating .cj-board-music{visibility:hidden}
+
+.wv-privacy .prose a{color:#7a1414;font-weight:700;text-decoration:underline}
