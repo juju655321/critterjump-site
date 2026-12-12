@@ -1,11 +1,11 @@
-/* v56 preview: home band banner shows the whole band; adds Kevin's Cookie Laws to the songs. */
-const CACHE = "critter-jump-v56";
+/* v57 preview: home footer line reads just Jupiter Rockets (link to jupiterrockets.com). */
+const CACHE = "critter-jump-v57-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-1edbccb2.js","/assets/index-acce9881.css"];
+const BUILD_ASSETS = ["/assets/index-1cee4ee0.js","/assets/index-acce9881.css"];
 const PRECACHE = [
   "/",
   "/index.html",
