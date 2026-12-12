@@ -1,5 +1,5 @@
 /* v56 preview: home band banner shows the whole band; adds Kevin's Cookie Laws to the songs. */
-const CACHE = "critter-jump-v56-preview";
+const CACHE = "critter-jump-v56";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
