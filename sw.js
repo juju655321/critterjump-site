@@ -1,5 +1,5 @@
 /* v57 preview: home footer line reads just Jupiter Rockets (link to jupiterrockets.com). */
-const CACHE = "critter-jump-v57-preview";
+const CACHE = "critter-jump-v57";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
