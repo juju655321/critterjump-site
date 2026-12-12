@@ -1,11 +1,11 @@
-/* v32: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
-const CACHE = "critter-jump-v54";
+/* v55 preview: review fixes (store badges, finale, scoring, preloaded stage art, desktop scale). Precaches fonts, coach portraits, Level 1 art, every stage backdrop and the finale cast. */
+const CACHE = "critter-jump-v55-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-91fcecd7.js","/assets/index-8ccde953.css"];
+const BUILD_ASSETS = ["/assets/index-2de0e2f4.js","/assets/index-1f252c3e.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -27,6 +27,18 @@ const PRECACHE = [
   "/assets/images/stages/stage04-point-pleasant-riverfront-night.jpg",
   "/assets/images/stages/stage05-beckley-exhibition-coal-mine-day.jpg",
   "/assets/images/stages/stage05-beckley-exhibition-coal-mine-night.jpg",
+  "/assets/images/stages/stage06-gristmill-day.jpg",
+  "/assets/images/stages/stage06-gristmill-night.jpg",
+  "/assets/images/stages/stage07-river-valley-overlook-day.jpg",
+  "/assets/images/stages/stage07-river-valley-overlook-night.jpg",
+  "/assets/images/stages/stage08-cliff-valley-day.jpg",
+  "/assets/images/stages/stage08-cliff-valley-night.jpg",
+  "/assets/images/stages/stage09-pink-sky-boulders-day.jpg",
+  "/assets/images/stages/stage09-pink-sky-boulders-night.jpg",
+  "/assets/images/stages/stage10-wide-falls-day.jpg",
+  "/assets/images/stages/stage10-wide-falls-night.jpg",
+  "/assets/images/stages/stage11-highland-overlook-day.jpg",
+  "/assets/images/stages/stage11-highland-overlook-night.jpg",
   "/assets/images/stages/stage12-beauty-mountain-overlook-day.jpg",
   "/assets/images/stages/stage12-beauty-mountain-overlook-night.jpg",
   "/assets/images/stages/stage13-blackwater-falls-day.jpg",
@@ -35,6 +47,11 @@ const PRECACHE = [
   "/assets/images/stages/stage14-dolly-sods-night.jpg",
   "/assets/images/stages/stage15-seneca-rocks-day.jpg",
   "/assets/images/stages/stage15-seneca-rocks-night.jpg",
+  "/assets/images/finale/kevin.png",
+  "/assets/images/finale/sydney.png",
+  "/assets/images/finale/buddy.png",
+  "/assets/images/finale/mothman.png",
+  "/assets/images/finale/duke.png",
   "/assets/images/mascot/kevin-guitar.png",
   "/assets/images/mascot/sydney-singing.png",
   "/assets/images/hills.svg",
@@ -48,6 +65,8 @@ const PRECACHE = [
   "/assets/audio/bouncing-banjo.mp3",
   "/assets/audio/jumping-jack-flashlight.mp3",
   "/assets/audio/jumping-jack-flashlight-extended.mp3",
+  "/assets/audio/jar-and-jug-jam-take-2.mp3",
+  "/assets/audio/jar-and-jug-jam.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
   "/assets/audio/sfx/land_thunk.mp3",
   "/assets/audio/sfx/splash.mp3",
@@ -142,6 +161,7 @@ const PRECACHE = [
   "/assets/levels/L1-cardi/boards/L1-4-heart.png",
   "/assets/levels/L1-cardi/host.png",
   "/assets/levels/L1-cardi/title.png",
+  "/assets/levels/L1-cardi/title.jpg",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
   "/icons/icon-maskable-512.png",
