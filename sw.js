@@ -1,11 +1,11 @@
-/* v55 preview: review fixes (store badges, finale, scoring, preloaded stage art, desktop scale). Precaches fonts, coach portraits, Level 1 art, every stage backdrop and the finale cast. */
-const CACHE = "critter-jump-v55";
+/* v56 preview: home band banner shows the whole band; adds Kevin's Cookie Laws to the songs. */
+const CACHE = "critter-jump-v56-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-2de0e2f4.js","/assets/index-1f252c3e.css"];
+const BUILD_ASSETS = ["/assets/index-1edbccb2.js","/assets/index-acce9881.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -67,6 +67,7 @@ const PRECACHE = [
   "/assets/audio/jumping-jack-flashlight-extended.mp3",
   "/assets/audio/jar-and-jug-jam-take-2.mp3",
   "/assets/audio/jar-and-jug-jam.mp3",
+  "/assets/audio/kevins-cookie-laws.mp3",
   "/assets/audio/sfx/wood_clack.mp3",
   "/assets/audio/sfx/land_thunk.mp3",
   "/assets/audio/sfx/splash.mp3",
