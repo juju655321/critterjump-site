@@ -1,11 +1,11 @@
 /* v32: "Sydney Bee, Jump With Me" build. Precaches fonts, coach portraits and Level 1 art, and serves cached audio to Range requests when offline. */
-const CACHE = "critter-jump-v52";
+const CACHE = "critter-jump-v53-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-e75fccb5.js","/assets/index-6edd321a.css"];
+const BUILD_ASSETS = ["/assets/index-9c4d2eb6.js","/assets/index-6edd321a.css"];
 const PRECACHE = [
   "/",
   "/index.html",
@@ -17,6 +17,16 @@ const PRECACHE = [
   "/assets/images/band-loop-v13-poster.png",
   "/assets/images/gorge-fire.jpg",
   "/assets/images/gorge-night.jpg",
+  "/assets/images/stages/stage01-coopers-rock-overlook-day.jpg",
+  "/assets/images/stages/stage01-coopers-rock-overlook-night.jpg",
+  "/assets/images/stages/stage02-cass-scenic-railroad-day.jpg",
+  "/assets/images/stages/stage02-cass-scenic-railroad-night.jpg",
+  "/assets/images/stages/stage03-spruce-knob-summit-day.jpg",
+  "/assets/images/stages/stage03-spruce-knob-summit-night.jpg",
+  "/assets/images/stages/stage04-point-pleasant-riverfront-day.jpg",
+  "/assets/images/stages/stage04-point-pleasant-riverfront-night.jpg",
+  "/assets/images/stages/stage05-beckley-exhibition-coal-mine-day.jpg",
+  "/assets/images/stages/stage05-beckley-exhibition-coal-mine-night.jpg",
   "/assets/images/stages/stage12-beauty-mountain-overlook-day.jpg",
   "/assets/images/stages/stage12-beauty-mountain-overlook-night.jpg",
   "/assets/images/stages/stage13-blackwater-falls-day.jpg",
