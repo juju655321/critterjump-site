@@ -1,5 +1,5 @@
 /* v55 preview: review fixes (store badges, finale, scoring, preloaded stage art, desktop scale). Precaches fonts, coach portraits, Level 1 art, every stage backdrop and the finale cast. */
-const CACHE = "critter-jump-v55-preview";
+const CACHE = "critter-jump-v55";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
