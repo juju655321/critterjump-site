@@ -3,7 +3,7 @@
  * gets Xbox-style labels. Keyboard, mouse and touch are never touched.
  *
  * JRGamepad.init({
- *   deadzone: 0.35,
+ *   deadzone: 0.35, stickDirs: true (false = left stick only reported through onFrame),
  *   onPress(name, ev)   // 'confirm' 'back' 'square' 'triangle' 'l1' 'r1' 'l2' 'r2' 'create' 'options' 'l3' 'r3' 'touchpad'
  *   onDir(dir, ev)      // 'up' 'down' 'left' 'right' (d-pad or left stick, with key repeat)
  *   onRelease(name)
@@ -92,7 +92,7 @@
     var lx = (pad.axes && pad.axes[0]) || 0, ly = (pad.axes && pad.axes[1]) || 0, rx = (pad.axes && pad.axes[2]) || 0, ry = (pad.axes && pad.axes[3]) || 0;
     if (Math.abs(lx) < dz) lx = 0; if (Math.abs(ly) < dz) ly = 0; if (Math.abs(rx) < dz) rx = 0; if (Math.abs(ry) < dz) ry = 0;
     if (lx || ly || rx || ry) any = true;
-    var d = held.up ? 'up' : held.down ? 'down' : held.left ? 'left' : held.right ? 'right' : dirOf(lx, ly, dz);
+    var d = held.up ? 'up' : held.down ? 'down' : held.left ? 'left' : held.right ? 'right' : (opts.stickDirs === false ? null : dirOf(lx, ly, dz));
     var wasOn = state.on;
     if (any && !wasOn) { /* reveal first */ setOn(true); state.swallow = true; }
     if (any) bump();
