@@ -1,11 +1,11 @@
-/* v57 preview: home footer line reads just Jupiter Rockets (link to jupiterrockets.com). */
-const CACHE = "critter-jump-v57";
+/* v58 preview (gamepad-v1): game controller support (jr-gamepad-v1.js + cj-gamepad-v1.js). */
+const CACHE = "critter-jump-v58-preview";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
   return path === "/" ? `${base}/` : `${base}${path}`;
 }
-const BUILD_ASSETS = ["/assets/index-1cee4ee0.js","/assets/index-acce9881.css"];
+const BUILD_ASSETS = ["/assets/index-1cee4ee0.js","/assets/index-acce9881.css","/assets/jr-gamepad-v1.js","/assets/cj-gamepad-v1.js"];
 const PRECACHE = [
   "/",
   "/index.html",

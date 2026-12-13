@@ -1,0 +1,4 @@
+# Game controller support (gamepad-v1 preview)
+- assets/jr-gamepad-v1.js: small standard-mapping Gamepad API helper (deadzone, repeat, glyph set, toast, prompt bar, silent rumble). PS-style glyphs when the pad id matches 054c / DualSense / DualShock, Xbox labels otherwise.
+- assets/cj-gamepad-v1.js: Critter Jump layer. It only moves a cursor/focus and re-uses the game's own Enter-on-nest and button clicks, so keyboard, mouse and touch are unchanged. Not part of the (private) game source: the next build from source must keep both script tags in index.html.
+- Controls: d-pad / left stick moves the cursor; Cross picks up / hops; Circle puts back / closes / goes back; Square = Hint; Triangle = Undo; Options = jump between board and buttons; L1/R1 = prev/next song; L2 = music; right stick scrolls.
