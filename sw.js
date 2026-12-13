@@ -1,5 +1,5 @@
 /* v58 preview (gamepad-v1): game controller support (jr-gamepad-v1.js + cj-gamepad-v1.js). */
-const CACHE = "critter-jump-v58-preview";
+const CACHE = "critter-jump-v58";
 /** Scope-relative. On critterjump.com the scope is /. */
 function scoped(path) {
   const base = new URL(self.registration.scope).pathname.replace(/\/$/, "");
